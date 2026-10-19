@@ -1,0 +1,14 @@
+node_modules/
+.venv/
+.env
+.runtime/
+frontend/dist/
+release/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+
+# 本机生成的项目路径和工具缓存
+desktop/runtime.json
+.ruff_cache/

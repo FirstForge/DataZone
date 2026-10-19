@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-19",
+  "typecheck_and_production_build": "passed",
+  "mysql": "9.7.0",
+  "neo4j": "5.26.12-community",
+  "desktop": "Electron 44.9.0 / macOS x64",
+  "integration_tests": ".....                                                                    [100%]\n5 passed in 4.85s",
+  "npm_known_vulnerabilities": 0,
+  "python_known_vulnerabilities": 0,
+  "mysql_migration": "0002_integrity",
+  "mysql_connection": "TLS_AES_128_GCM_SHA256",
+  "public_web_import": "example.com 200 / Example Domain",
+  "runtime_versions": {
+    "fastapi": "0.146.0",
+    "SQLAlchemy": "2.1.5",
+    "neo4j": "6.4.1",
+    "pypdf": "6.21.1",
+    "starlette": "1.9.0"
+  },
+  "limitations_document": "../项目说明/苹果桌面端使用说明.md"
+}

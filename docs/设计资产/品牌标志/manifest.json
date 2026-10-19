@@ -1,0 +1,93 @@
+{
+  "date": "2026-10-13",
+  "penpot_page_id": "26549bbb-3a10-8086-8008-c77c0c30e3d4",
+  "replaced_default_logo": 4,
+  "window_logo_instances": 50,
+  "issues": [],
+  "assets": [
+    {
+      "file": "datazone-icon-dark-1024.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    {
+      "file": "datazone-icon-dark-1024.svg"
+    },
+    {
+      "file": "datazone-icon-light-1024.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    {
+      "file": "datazone-icon-light-1024.svg"
+    },
+    {
+      "file": "datazone-mark-dark-transparent-1024.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "file": "datazone-mark-dark-transparent-1024.svg"
+    },
+    {
+      "file": "datazone-mark-light-transparent-1024.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "file": "datazone-mark-light-transparent-1024.svg"
+    },
+    {
+      "file": "datazone-wordmark-dark-1600x420.png",
+      "size": [
+        1600,
+        420
+      ],
+      "mode": "RGB",
+      "alpha_extrema": null
+    },
+    {
+      "file": "datazone-wordmark-dark-1600x420.svg"
+    },
+    {
+      "file": "datazone-wordmark-light-1600x420.png",
+      "size": [
+        1600,
+        420
+      ],
+      "mode": "RGB",
+      "alpha_extrema": null
+    },
+    {
+      "file": "datazone-wordmark-light-1600x420.svg"
+    }
+  ]
+}

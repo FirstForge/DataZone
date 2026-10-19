@@ -1,0 +1,153 @@
+{
+  "created": [],
+  "existing": [
+    "a8e264ee0e8eaa39db39315f1cbb5e8b",
+    "c709a726e28af9e5916a185e222180cb",
+    "a13febe2401e6028cebe2d94aaaa3691",
+    "09b0a641c3e839cfee3c00a9ac8aa849",
+    "054fdaec88fa985d7001bc39afa52ca0",
+    "a05013de5ad1d1f1407af34521b6f73e",
+    "c47788d599126938754842b05fc34c4e",
+    "374d94ad789c1f4264055c90a2d85573",
+    "3574e67ab7b881bd3b0139601d46af5b",
+    "eddcba8631e13372b5fdec15ce463c95",
+    "3893c39ab1955dd1fb0124548126c41d",
+    "888386bcbd27796a3bbc293449918f61",
+    "c12d35c97dd76fdd5212d361ac91d1c2",
+    "6e2f56689949bcc4a5fa359bc384a31d",
+    "e00c5d41281a0cfcee0fc39e7f77fa38",
+    "51ee613c7afb5ff45b3541bc9dfbe9cf"
+  ],
+  "ready": [
+    "a8e264ee0e8eaa39db39315f1cbb5e8b",
+    "c709a726e28af9e5916a185e222180cb",
+    "a13febe2401e6028cebe2d94aaaa3691",
+    "09b0a641c3e839cfee3c00a9ac8aa849",
+    "054fdaec88fa985d7001bc39afa52ca0",
+    "a05013de5ad1d1f1407af34521b6f73e",
+    "c47788d599126938754842b05fc34c4e",
+    "374d94ad789c1f4264055c90a2d85573",
+    "3574e67ab7b881bd3b0139601d46af5b",
+    "eddcba8631e13372b5fdec15ce463c95",
+    "3893c39ab1955dd1fb0124548126c41d",
+    "888386bcbd27796a3bbc293449918f61",
+    "c12d35c97dd76fdd5212d361ac91d1c2",
+    "6e2f56689949bcc4a5fa359bc384a31d",
+    "e00c5d41281a0cfcee0fc39e7f77fa38",
+    "51ee613c7afb5ff45b3541bc9dfbe9cf"
+  ],
+  "statistics": {
+    "1": {
+      "documents": 9,
+      "characters": 9997,
+      "nodes": 58,
+      "relations": 56
+    },
+    "2": {
+      "documents": 15,
+      "characters": 15117,
+      "nodes": 99,
+      "relations": 98
+    }
+  },
+  "reader_permission_check": "passed",
+  "corpus": [
+    {
+      "title": "太阳系研习手册：结构、尺度与行星比较.md",
+      "id": "a8e264ee0e8eaa39db39315f1cbb5e8b",
+      "characters": 1494,
+      "library_id": 1
+    },
+    {
+      "title": "地月系统专题：自转、公转、月相与观测证据.md",
+      "id": "c709a726e28af9e5916a185e222180cb",
+      "characters": 1355,
+      "library_id": 1
+    },
+    {
+      "title": "火星研究笔记：环境、液态水线索与生命问题.md",
+      "id": "a13febe2401e6028cebe2d94aaaa3691",
+      "characters": 1346,
+      "library_id": 1
+    },
+    {
+      "title": "木星与土星比较：巨行星、行星环与冰卫星.md",
+      "id": "09b0a641c3e839cfee3c00a9ac8aa849",
+      "characters": 1392,
+      "library_id": 1
+    },
+    {
+      "title": "小天体与科学证据：小行星、样品及结论边界.md",
+      "id": "054fdaec88fa985d7001bc39afa52ca0",
+      "characters": 1315,
+      "library_id": 1
+    },
+    {
+      "title": "星桥项目章程与需求说明 v1.0 · 企业演示.md",
+      "id": "a05013de5ad1d1f1407af34521b6f73e",
+      "characters": 1348,
+      "library_id": 2
+    },
+    {
+      "title": "星桥发布运行手册：准备、灰度、回滚与复盘 · 企业演示.md",
+      "id": "c47788d599126938754842b05fc34c4e",
+      "characters": 1698,
+      "library_id": 2
+    },
+    {
+      "title": "测试验收与质量门禁清单 · 企业演示.md",
+      "id": "374d94ad789c1f4264055c90a2d85573",
+      "characters": 1210,
+      "library_id": 2
+    },
+    {
+      "title": "试点客户访谈与反馈台账 · 企业演示.md",
+      "id": "3574e67ab7b881bd3b0139601d46af5b",
+      "characters": 1227,
+      "library_id": 2
+    },
+    {
+      "title": "事件响应与故障演练手册 · 企业演示.md",
+      "id": "eddcba8631e13372b5fdec15ce463c95",
+      "characters": 1149,
+      "library_id": 2
+    },
+    {
+      "title": "企业资料治理与权限申请制度 · 企业演示.md",
+      "id": "3893c39ab1955dd1fb0124548126c41d",
+      "characters": 1182,
+      "library_id": 3
+    },
+    {
+      "title": "差旅与费用报销实施细则 · 企业演示.md",
+      "id": "888386bcbd27796a3bbc293449918f61",
+      "characters": 1226,
+      "library_id": 3
+    },
+    {
+      "title": "新成员入职与知识库使用指南 · 企业演示.md",
+      "id": "c12d35c97dd76fdd5212d361ac91d1c2",
+      "characters": 1252,
+      "library_id": 3
+    },
+    {
+      "title": "星桥季度资源评审纪要 · 管理权限演示.md",
+      "id": "6e2f56689949bcc4a5fa359bc384a31d",
+      "characters": 1031,
+      "library_id": 4
+    },
+    {
+      "title": "天文研究综合练习册：从问题、观察到有依据的结论.md",
+      "id": "e00c5d41281a0cfcee0fc39e7f77fa38",
+      "characters": 2468,
+      "library_id": 1
+    },
+    {
+      "title": "星桥客户交付完整案例：需求、变更、故障、回访与归档.md",
+      "id": "51ee613c7afb5ff45b3541bc9dfbe9cf",
+      "characters": 3110,
+      "library_id": 2
+    }
+  ],
+  "original_download_verification": "16/16 byte-identical"
+}

@@ -1,0 +1,58 @@
+{
+  "name": "datazone",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DataZone — 让知识彼此连接",
+  "author": "DataZone",
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "dev:web": "vite --config frontend/vite.config.ts",
+    "build": "tsc --noEmit && vite build --config frontend/vite.config.ts",
+    "desktop": "electron .",
+    "package:mac": "npm run build && electron-builder --mac dir"
+  },
+  "devDependencies": {
+    "@radix-ui/react-context-menu": "^2.4.1",
+    "@radix-ui/react-dialog": "^1.1.15",
+    "@radix-ui/react-dropdown-menu": "^2.1.16",
+    "@types/cytoscape": "^3.21.9",
+    "@types/cytoscape-fcose": "^2.2.5",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "6.1.2",
+    "cytoscape": "^3.33.1",
+    "cytoscape-fcose": "^2.2.0",
+    "electron": "44.9.0",
+    "electron-builder": "26.15.3",
+    "lucide-react": "^0.468.0",
+    "prettier": "3.9.10",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "sharp": "0.35.5",
+    "typescript": "^5.8.3",
+    "vite": "8.3.4"
+  },
+  "build": {
+    "appId": "app.datazone.desktop",
+    "productName": "DataZone",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "desktop/**",
+      "frontend/dist/**",
+      "package.json"
+    ],
+    "mac": {
+      "category": "public.app-category.productivity",
+      "icon": "desktop/icon.icns",
+      "identity": null
+    },
+    "asar": true
+  },
+  "type": "module",
+  "overrides": {
+    "sprintf-js": ">=1.1.4"
+  }
+}

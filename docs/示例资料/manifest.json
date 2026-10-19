@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "file": "宇宙探索/太阳系研习手册—结构、尺度与行星比较.md",
+      "library_id": 1,
+      "title": "太阳系研习手册：结构、尺度与行星比较",
+      "sources": [
+        "https://science.nasa.gov/solar-system/solar-system-facts/"
+      ]
+    },
+    {
+      "file": "宇宙探索/地月系统专题—自转、公转、月相与观测证据.md",
+      "library_id": 1,
+      "title": "地月系统专题：自转、公转、月相与观测证据",
+      "sources": [
+        "https://science.nasa.gov/moon/facts/"
+      ]
+    },
+    {
+      "file": "宇宙探索/火星研究笔记—环境、液态水线索与生命问题.md",
+      "library_id": 1,
+      "title": "火星研究笔记：环境、液态水线索与生命问题",
+      "sources": [
+        "https://science.nasa.gov/mars/facts/"
+      ]
+    },
+    {
+      "file": "宇宙探索/木星与土星比较—巨行星、行星环与冰卫星.md",
+      "library_id": 1,
+      "title": "木星与土星比较：巨行星、行星环与冰卫星",
+      "sources": [
+        "https://science.nasa.gov/jupiter/jupiter-facts/",
+        "https://science.nasa.gov/saturn/facts/"
+      ]
+    },
+    {
+      "file": "宇宙探索/小天体与科学证据—小行星、样品及结论边界.md",
+      "library_id": 1,
+      "title": "小天体与科学证据：小行星、样品及结论边界",
+      "sources": [
+        "https://science.nasa.gov/solar-system/asteroids/"
+      ]
+    },
+    {
+      "file": "企业演示/星桥项目章程与需求说明—企业演示.md",
+      "library_id": 2,
+      "title": "星桥项目章程与需求说明 v1.0 · 企业演示",
+      "sources": []
+    },
+    {
+      "file": "企业演示/星桥发布运行手册—准备、灰度、回滚与复盘—企业演示.md",
+      "library_id": 2,
+      "title": "星桥发布运行手册：准备、灰度、回滚与复盘 · 企业演示",
+      "sources": []
+    },
+    {
+      "file": "企业演示/测试验收与质量门禁清单—企业演示.md",
+      "library_id": 2,
+      "title": "测试验收与质量门禁清单 · 企业演示",
+      "sources": []
+    },
+    {
+      "file": "企业演示/试点客户访谈与反馈台账—企业演示.md",
+      "library_id": 2,
+      "title": "试点客户访谈与反馈台账 · 企业演示",
+      "sources": []
+    },
+    {
+      "file": "企业演示/事件响应与故障演练手册—企业演示.md",
+      "library_id": 2,
+      "title": "事件响应与故障演练手册 · 企业演示",
+      "sources": []
+    },
+    {
+      "file": "企业演示/企业资料治理与权限申请制度—企业演示.md",
+      "library_id": 3,
+      "title": "企业资料治理与权限申请制度 · 企业演示",
+      "sources": []
+    },
+    {
+      "file": "企业演示/差旅与费用报销实施细则—企业演示.md",
+      "library_id": 3,
+      "title": "差旅与费用报销实施细则 · 企业演示",
+      "sources": []
+    },
+    {
+      "file": "企业演示/新成员入职与知识库使用指南—企业演示.md",
+      "library_id": 3,
+      "title": "新成员入职与知识库使用指南 · 企业演示",
+      "sources": []
+    },
+    {
+      "file": "企业演示/星桥季度资源评审纪要—管理权限演示.md",
+      "library_id": 4,
+      "title": "星桥季度资源评审纪要 · 管理权限演示",
+      "sources": []
+    },
+    {
+      "file": "宇宙探索/天文研究综合练习册—从问题、观察到有依据的结论.md",
+      "library_id": 1,
+      "title": "天文研究综合练习册：从问题、观察到有依据的结论",
+      "sources": []
+    },
+    {
+      "file": "企业演示/星桥客户交付完整案例—需求、变更、故障、回访与归档.md",
+      "library_id": 2,
+      "title": "星桥客户交付完整案例：需求、变更、故障、回访与归档",
+      "sources": []
+    }
+  ]
+}

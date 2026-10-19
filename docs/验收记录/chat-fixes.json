@@ -1,0 +1,16 @@
+{
+  "archiveDuringRequest": [
+    {
+      "disabled": true,
+      "name": "归档聊天：归档闪动验收（临时）",
+      "opacity": "1"
+    },
+    {
+      "disabled": false,
+      "name": "归档聊天：新会话",
+      "opacity": "0"
+    }
+  ],
+  "newChatCountBefore": 1,
+  "newChatCountAfter": 1
+}

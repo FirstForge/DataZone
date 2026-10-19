@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-19",
+  "changes": [
+    "Dock 透明留白与圆角图标",
+    "设置版本号固定底部",
+    "模型与 API 设置和会话入口"
+  ],
+  "protocols": 6,
+  "presets": 16,
+  "tests": ".............................                                            [100%]\n29 passed in 6.03s",
+  "typecheck_build_package": "passed",
+  "mysql_migration": "0003_model_connections",
+  "keyring": "25.7.0",
+  "keychain_smoke_test": "passed: only temporary non-secret value used and removed",
+  "real_paid_provider_tests": "not run: no real provider keys supplied",
+  "npm_vulnerabilities": 0,
+  "python_vulnerabilities": 0
+}

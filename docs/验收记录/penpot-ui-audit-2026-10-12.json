@@ -1,0 +1,2047 @@
+{
+  "final": [
+    {
+      "page": "设计规范与组件",
+      "pageId": "17193a1f-939a-80b5-8008-c70db9af79ef",
+      "id": "773e00d6-5091-802e-8008-c71f63e2cb51",
+      "name": "DataZone / 视觉规范与设计说明",
+      "w": 1440,
+      "h": 900,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "设计规范与组件",
+      "pageId": "17193a1f-939a-80b5-8008-c70db9af79ef",
+      "id": "773e00d6-5091-802e-8008-c71f669fb8d7",
+      "name": "公共组件 / 按钮、输入、状态与资料卡片",
+      "w": 1440,
+      "h": 900,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "工作台与问答",
+      "pageId": "773e00d6-5091-802e-8008-c719ac175289",
+      "id": "773e00d6-5091-802e-8008-c719acc7083d",
+      "name": "会话 / 企业管理员 / 正常问答",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "工作台与问答",
+      "pageId": "773e00d6-5091-802e-8008-c719ac175289",
+      "id": "773e00d6-5091-802e-8008-c71a0db04279",
+      "name": "会话 / 个人空间 / 首次使用",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "工作台与问答",
+      "pageId": "773e00d6-5091-802e-8008-c719ac175289",
+      "id": "773e00d6-5091-802e-8008-c71a11ecf73d",
+      "name": "知识库会话 / 企业员工 / 整理客户反馈",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "工作台与问答",
+      "pageId": "773e00d6-5091-802e-8008-c719ac175289",
+      "id": "773e00d6-5091-802e-8008-c71a18f5a3ad",
+      "name": "问答状态 / 正在生成回答",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "工作台与问答",
+      "pageId": "773e00d6-5091-802e-8008-c719ac175289",
+      "id": "773e00d6-5091-802e-8008-c71a23d96f71",
+      "name": "问答状态 / 资料不足",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "工作台与问答",
+      "pageId": "773e00d6-5091-802e-8008-c719ac175289",
+      "id": "773e00d6-5091-802e-8008-c71a2fca9d3d",
+      "name": "问答状态 / 回答失败与重试",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "工作台与问答",
+      "pageId": "773e00d6-5091-802e-8008-c719ac175289",
+      "id": "773e00d6-5091-802e-8008-c71a3f1eb932",
+      "name": "问答状态 / 资料权限已撤销",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "工作台与问答",
+      "pageId": "773e00d6-5091-802e-8008-c719ac175289",
+      "id": "773e00d6-5091-802e-8008-c71a51b56c2d",
+      "name": "会话 / 窄窗口适配",
+      "w": 1024,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "工作台与问答",
+      "pageId": "773e00d6-5091-802e-8008-c719ac175289",
+      "id": "773e00d6-5091-802e-8008-c71a6191fc99",
+      "name": "问答引用 / 来源侧栏与原文定位",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "主要内容 / 问答引用 / 来源侧栏与原文定位",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "工作台与问答",
+      "pageId": "773e00d6-5091-802e-8008-c719ac175289",
+      "id": "773e00d6-5091-802e-8008-c71a75ac92e3",
+      "name": "问答来源 / 联网补充",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "工作台与问答",
+      "pageId": "773e00d6-5091-802e-8008-c719ac175289",
+      "id": "b5c93503-92f8-8031-8008-c737e27cba52",
+      "name": "全局会话 / 跨库汇总 / 有权资料",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "工作台与问答",
+      "pageId": "773e00d6-5091-802e-8008-c719ac175289",
+      "id": "b5c93503-92f8-8031-8008-c73afd7e7d82",
+      "name": "知识库会话 / 内部制度库 / 差旅报销",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "工作台与问答",
+      "pageId": "773e00d6-5091-802e-8008-c719ac175289",
+      "id": "b5c93503-92f8-8031-8008-c73b186116f6",
+      "name": "新建会话 / 产品知识库",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "工作台与问答",
+      "pageId": "773e00d6-5091-802e-8008-c719ac175289",
+      "id": "b5c93503-92f8-8031-8008-c73b202b404e",
+      "name": "新建会话 / 全局有权知识库",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "工作台与问答",
+      "pageId": "773e00d6-5091-802e-8008-c719ac175289",
+      "id": "b5c93503-92f8-8031-8008-c73d11e7ca45",
+      "name": "新建会话 / 内部制度库",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "工作台与问答",
+      "pageId": "773e00d6-5091-802e-8008-c719ac175289",
+      "id": "61624680-e998-800f-8008-c7719bab8919",
+      "name": "公共浮层 / 账号菜单 / Plus会员",
+      "w": 328,
+      "h": 320,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "工作台与问答",
+      "pageId": "773e00d6-5091-802e-8008-c719ac175289",
+      "id": "61624680-e998-800f-8008-c7719bc18d23",
+      "name": "公共浮层 / 账号菜单 / Free会员",
+      "w": 328,
+      "h": 320,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "知识库与资料",
+      "pageId": "773e00d6-5091-802e-8008-c71ae8b80200",
+      "id": "773e00d6-5091-802e-8008-c71ae9469303",
+      "name": "知识库 / 列表总览",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "知识库与资料",
+      "pageId": "773e00d6-5091-802e-8008-c71ae8b80200",
+      "id": "773e00d6-5091-802e-8008-c71aec523284",
+      "name": "资料管理 / 文件夹与资料列表",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "知识库与资料",
+      "pageId": "773e00d6-5091-802e-8008-c71ae8b80200",
+      "id": "773e00d6-5091-802e-8008-c71af5ccfdb4",
+      "name": "资料预览 / PDF / 员工受限操作",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "知识库与资料",
+      "pageId": "773e00d6-5091-802e-8008-c71ae8b80200",
+      "id": "773e00d6-5091-802e-8008-c71b3ea0a0f0",
+      "name": "资料预览 / 音频与逐字稿",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "知识库与资料",
+      "pageId": "773e00d6-5091-802e-8008-c71ae8b80200",
+      "id": "773e00d6-5091-802e-8008-c71b4355bf88",
+      "name": "资料预览 / 视频与时间定位",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "知识库与资料",
+      "pageId": "773e00d6-5091-802e-8008-c71ae8b80200",
+      "id": "773e00d6-5091-802e-8008-c71b4a8614ae",
+      "name": "资料预览 / Excel 工作表",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "知识库与资料",
+      "pageId": "773e00d6-5091-802e-8008-c71ae8b80200",
+      "id": "773e00d6-5091-802e-8008-c71b57ebcd60",
+      "name": "资料预览 / Word 正文",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "知识库与资料",
+      "pageId": "773e00d6-5091-802e-8008-c71ae8b80200",
+      "id": "773e00d6-5091-802e-8008-c71b6356bd4d",
+      "name": "资料预览 / PPT 幻灯片",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "知识库与资料",
+      "pageId": "773e00d6-5091-802e-8008-c71ae8b80200",
+      "id": "773e00d6-5091-802e-8008-c71f9fb557da",
+      "name": "资料回收站 / 恢复入口",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "知识库与资料",
+      "pageId": "773e00d6-5091-802e-8008-c71ae8b80200",
+      "id": "773e00d6-5091-802e-8008-c71fa495956a",
+      "name": "资料预览 / 网页与来源",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "知识库与资料",
+      "pageId": "773e00d6-5091-802e-8008-c71ae8b80200",
+      "id": "773e00d6-5091-802e-8008-c71faaea30c4",
+      "name": "资料搜索 / 无结果",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "知识库与资料",
+      "pageId": "773e00d6-5091-802e-8008-c71ae8b80200",
+      "id": "61624680-e998-800f-8008-c7719f01bce9",
+      "name": "公共浮层 / 账号菜单 / Plus会员",
+      "w": 328,
+      "h": 320,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "企业审核与使用申请",
+      "pageId": "773e00d6-5091-802e-8008-c71ba0bba77e",
+      "id": "773e00d6-5091-802e-8008-c71ba0d8c999",
+      "name": "资料审核",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "企业审核与使用申请",
+      "pageId": "773e00d6-5091-802e-8008-c71ba0bba77e",
+      "id": "773e00d6-5091-802e-8008-c71ba535b704",
+      "name": "资料使用申请",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "企业审核与使用申请",
+      "pageId": "773e00d6-5091-802e-8008-c71ba0bba77e",
+      "id": "773e00d6-5091-802e-8008-c71bace85ccc",
+      "name": "我的资料提交",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "企业审核与使用申请",
+      "pageId": "773e00d6-5091-802e-8008-c71ba0bba77e",
+      "id": "773e00d6-5091-802e-8008-c71bb73a82af",
+      "name": "我的使用申请",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "企业审核与使用申请",
+      "pageId": "773e00d6-5091-802e-8008-c71ba0bba77e",
+      "id": "773e00d6-5091-802e-8008-c71bf99d3d4f",
+      "name": "审核资料 · 客户调研访谈",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "企业审核与使用申请",
+      "pageId": "773e00d6-5091-802e-8008-c71ba0bba77e",
+      "id": "773e00d6-5091-802e-8008-c71bfd0e7768",
+      "name": "审批使用申请",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "企业审核与使用申请",
+      "pageId": "773e00d6-5091-802e-8008-c71ba0bba77e",
+      "id": "773e00d6-5091-802e-8008-c71c01022b23",
+      "name": "资料已退回 · 请修改后提交",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "企业审核与使用申请",
+      "pageId": "773e00d6-5091-802e-8008-c71ba0bba77e",
+      "id": "61624680-e998-800f-8008-c771a0db775d",
+      "name": "公共浮层 / 账号菜单 / Plus会员",
+      "w": 328,
+      "h": 320,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "知识图谱与纠错",
+      "pageId": "773e00d6-5091-802e-8008-c71c4c3297c6",
+      "id": "773e00d6-5091-802e-8008-c71c4ccaff3a",
+      "name": "知识图谱",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "知识图谱与纠错",
+      "pageId": "773e00d6-5091-802e-8008-c71c4c3297c6",
+      "id": "773e00d6-5091-802e-8008-c71c50a50b2e",
+      "name": "纠正知识关联",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "知识图谱与纠错",
+      "pageId": "773e00d6-5091-802e-8008-c71c4c3297c6",
+      "id": "773e00d6-5091-802e-8008-c71c55f0f54d",
+      "name": "图谱纠错记录",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "知识图谱与纠错",
+      "pageId": "773e00d6-5091-802e-8008-c71c4c3297c6",
+      "id": "61624680-e998-800f-8008-c771a1fb1542",
+      "name": "公共浮层 / 账号菜单 / Plus会员",
+      "w": 328,
+      "h": 320,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "企业成员与权限",
+      "pageId": "773e00d6-5091-802e-8008-c71ca1ba0311",
+      "id": "773e00d6-5091-802e-8008-c71ca1e065df",
+      "name": "企业成员",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "企业成员与权限",
+      "pageId": "773e00d6-5091-802e-8008-c71ca1ba0311",
+      "id": "773e00d6-5091-802e-8008-c71ca6c74e22",
+      "name": "资料查阅与使用权限",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "企业成员与权限",
+      "pageId": "773e00d6-5091-802e-8008-c71ca1ba0311",
+      "id": "773e00d6-5091-802e-8008-c71cad8993ed",
+      "name": "成员详情 · 陈然",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "企业成员与权限",
+      "pageId": "773e00d6-5091-802e-8008-c71ca1ba0311",
+      "id": "773e00d6-5091-802e-8008-c71cb7b59d68",
+      "name": "设置 / 企业空间",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "设置侧栏 / 设置分类",
+      "avatar": true,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "企业成员与权限",
+      "pageId": "773e00d6-5091-802e-8008-c71ca1ba0311",
+      "id": "61624680-e998-800f-8008-c771a2fb264e",
+      "name": "公共浮层 / 账号菜单 / Plus会员",
+      "w": 328,
+      "h": 320,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "上传与资料处理",
+      "pageId": "773e00d6-5091-802e-8008-c71d02251534",
+      "id": "773e00d6-5091-802e-8008-c71d023bd102",
+      "name": "上传资料",
+      "w": 720,
+      "h": 710,
+      "avatar": false,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "上传与资料处理",
+      "pageId": "773e00d6-5091-802e-8008-c71d02251534",
+      "id": "773e00d6-5091-802e-8008-c71d032aadcb",
+      "name": "粘贴文字",
+      "w": 720,
+      "h": 710,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "上传与资料处理",
+      "pageId": "773e00d6-5091-802e-8008-c71d02251534",
+      "id": "773e00d6-5091-802e-8008-c71d0412978b",
+      "name": "导入网页",
+      "w": 720,
+      "h": 600,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "上传与资料处理",
+      "pageId": "773e00d6-5091-802e-8008-c71d02251534",
+      "id": "773e00d6-5091-802e-8008-c71d050c7154",
+      "name": "上传与分析任务",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "会话侧栏 / 知识库与全局会话",
+      "avatar": true,
+      "upload": 1,
+      "problems": []
+    },
+    {
+      "page": "上传与资料处理",
+      "pageId": "773e00d6-5091-802e-8008-c71d02251534",
+      "id": "61624680-e998-800f-8008-c771a3bfb16f",
+      "name": "公共浮层 / 账号菜单 / Plus会员",
+      "w": 328,
+      "h": 320,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71d39315248",
+      "name": "申请下载原文件",
+      "w": 640,
+      "h": 620,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71d3a0e0d65",
+      "name": "申请复制资料内容",
+      "w": 640,
+      "h": 620,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71d3ae149b1",
+      "name": "申请导出回答",
+      "w": 640,
+      "h": 620,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71d3c1990ac",
+      "name": "申请已提交",
+      "w": 640,
+      "h": 440,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71d3cb65f3f",
+      "name": "申请已同意",
+      "w": 640,
+      "h": 440,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71d3d6af1b9",
+      "name": "申请未通过",
+      "w": 640,
+      "h": 470,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71d6a73f3a7",
+      "name": "退回资料",
+      "w": 640,
+      "h": 500,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71d6afe808f",
+      "name": "确认通过审核",
+      "w": 640,
+      "h": 490,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71d6b6f507d",
+      "name": "同意使用申请",
+      "w": 640,
+      "h": 490,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71d6be18fe2",
+      "name": "拒绝使用申请",
+      "w": 640,
+      "h": 500,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71d6c86f8c4",
+      "name": "分享企业对话",
+      "w": 640,
+      "h": 570,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71d6d717df2",
+      "name": "已分享给企业成员",
+      "w": 640,
+      "h": 380,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71d6dfbff1e",
+      "name": "选择提问范围",
+      "w": 640,
+      "h": 620,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71da45131d6",
+      "name": "切换空间",
+      "w": 640,
+      "h": 580,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71da53cb8cb",
+      "name": "新建知识库",
+      "w": 640,
+      "h": 560,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71da5efd911",
+      "name": "新建文件夹",
+      "w": 640,
+      "h": 440,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71da68cd095",
+      "name": "邀请企业成员",
+      "w": 640,
+      "h": 590,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71da78ac14f",
+      "name": "设为企业管理员",
+      "w": 640,
+      "h": 470,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71da822e3e5",
+      "name": "移除企业成员",
+      "w": 640,
+      "h": 460,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71da8bb3ec1",
+      "name": "确认权限变更",
+      "w": 640,
+      "h": 500,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71da95dd9d1",
+      "name": "资料权限已变更",
+      "w": 640,
+      "h": 440,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71de09aaee3",
+      "name": "资料无法处理",
+      "w": 640,
+      "h": 500,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71de14b9488",
+      "name": "发现重复资料",
+      "w": 640,
+      "h": 520,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71de20d458a",
+      "name": "网页导入失败",
+      "w": 640,
+      "h": 430,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71de28ba4c7",
+      "name": "提交图谱纠错建议",
+      "w": 640,
+      "h": 590,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71de362836a",
+      "name": "纠错已保存",
+      "w": 640,
+      "h": 400,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71de40059fb",
+      "name": "编辑知识关系",
+      "w": 640,
+      "h": 590,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71de534af83",
+      "name": "移动资料",
+      "w": 640,
+      "h": 500,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71de621f266",
+      "name": "删除资料",
+      "w": 640,
+      "h": 450,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71fb337b273",
+      "name": "恢复资料",
+      "w": 640,
+      "h": 430,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c71fb3bcecdc",
+      "name": "申请查阅资料",
+      "w": 640,
+      "h": 560,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c7207c674866",
+      "name": "退出登录",
+      "w": 640,
+      "h": 340,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c7207ce70a9f",
+      "name": "转让企业所有者",
+      "w": 640,
+      "h": 510,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c7207dab6abd",
+      "name": "解散企业确认",
+      "w": 640,
+      "h": 480,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c7207e910bf0",
+      "name": "重命名资料",
+      "w": 640,
+      "h": 440,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c7207f50203e",
+      "name": "导出回答",
+      "w": 640,
+      "h": 490,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c72166a1ee3c",
+      "name": "下载资料",
+      "w": 640,
+      "h": 450,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c72232f2fc82",
+      "name": "联网补充设置",
+      "w": 640,
+      "h": 500,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c722341cb926",
+      "name": "企业暂未允许联网补充",
+      "w": 640,
+      "h": 390,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "773e00d6-5091-802e-8008-c72234d13a5b",
+      "name": "选择回答方式",
+      "w": 640,
+      "h": 490,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "b5c93503-92f8-8031-8008-c73b52b29aac",
+      "name": "新会话 · 选择资料范围",
+      "w": 560,
+      "h": 418,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "b5c93503-92f8-8031-8008-c73b53b7224a",
+      "name": "空间管理",
+      "w": 420,
+      "h": 492,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "b5c93503-92f8-8031-8008-c73b551b2b08",
+      "name": "引用已有资料",
+      "w": 480,
+      "h": 351,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "b5c93503-92f8-8031-8008-c73b559874b0",
+      "name": "会话操作",
+      "w": 420,
+      "h": 362,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "b5c93503-92f8-8031-8008-c73b561a65c6",
+      "name": "重命名会话",
+      "w": 480,
+      "h": 287,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "b5c93503-92f8-8031-8008-c73b56a69dda",
+      "name": "查找会话",
+      "w": 720,
+      "h": 660,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "b5c93503-92f8-8031-8008-c73b793e8dbe",
+      "name": "我的资料与申请",
+      "w": 420,
+      "h": 350,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "b5c93503-92f8-8031-8008-c763ad4ad577",
+      "name": "DataZone / 账号与设置 / Plus会员",
+      "w": 328,
+      "h": 320,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "b5c93503-92f8-8031-8008-c763aec77dc3",
+      "name": "DataZone / 账号与设置 / Free会员",
+      "w": 328,
+      "h": 320,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "pageId": "773e00d6-5091-802e-8008-c71d391fa7e4",
+      "id": "b5c93503-92f8-8031-8008-c763b059673a",
+      "name": "账号菜单 / Pro会员",
+      "w": 328,
+      "h": 320,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "设置与通知",
+      "pageId": "773e00d6-5091-802e-8008-c71e27caff19",
+      "id": "773e00d6-5091-802e-8008-c71e285b0f7f",
+      "name": "设置 / 常规",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "设置侧栏 / 设置分类",
+      "avatar": true,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "设置与通知",
+      "pageId": "773e00d6-5091-802e-8008-c71e27caff19",
+      "id": "773e00d6-5091-802e-8008-c71e2b6e35e2",
+      "name": "通知中心",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "设置侧栏 / 设置分类",
+      "avatar": true,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "设置与通知",
+      "pageId": "773e00d6-5091-802e-8008-c71e27caff19",
+      "id": "773e00d6-5091-802e-8008-c71e31ca9c85",
+      "name": "设置 / 会员与用量",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "设置侧栏 / 设置分类",
+      "avatar": true,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "设置与通知",
+      "pageId": "773e00d6-5091-802e-8008-c71e27caff19",
+      "id": "773e00d6-5091-802e-8008-c71e38da91ba",
+      "name": "企业操作记录",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "设置侧栏 / 设置分类",
+      "avatar": true,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "设置与通知",
+      "pageId": "773e00d6-5091-802e-8008-c71e27caff19",
+      "id": "b5c93503-92f8-8031-8008-c7641025fdb3",
+      "name": "设置 / 个人资料",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "设置侧栏 / 设置分类",
+      "avatar": true,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "设置与通知",
+      "pageId": "773e00d6-5091-802e-8008-c71e27caff19",
+      "id": "b5c93503-92f8-8031-8008-c7641038c238",
+      "name": "设置 / 外观 / 深色",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "设置侧栏 / 设置分类",
+      "avatar": true,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "设置与通知",
+      "pageId": "773e00d6-5091-802e-8008-c71e27caff19",
+      "id": "b5c93503-92f8-8031-8008-c76410422eff",
+      "name": "设置 / 通知偏好",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "设置侧栏 / 设置分类",
+      "avatar": true,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "设置与通知",
+      "pageId": "773e00d6-5091-802e-8008-c71e27caff19",
+      "id": "b5c93503-92f8-8031-8008-c764106284ca",
+      "name": "设置 / 帮助与关于",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "设置侧栏 / 设置分类",
+      "avatar": true,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "设置与通知",
+      "pageId": "773e00d6-5091-802e-8008-c71e27caff19",
+      "id": "b5c93503-92f8-8031-8008-c7641075093a",
+      "name": "设置 / 外观 / 浅色",
+      "w": 1440,
+      "h": 900,
+      "sidebar": "设置侧栏 / 设置分类",
+      "avatar": true,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "设置与通知",
+      "pageId": "773e00d6-5091-802e-8008-c71e27caff19",
+      "id": "61624680-e998-800f-8008-c771a637bad9",
+      "name": "公共浮层 / 账号菜单 / Plus会员",
+      "w": 328,
+      "h": 320,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "登录与空间创建",
+      "pageId": "773e00d6-5091-802e-8008-c71e81b5f8ab",
+      "id": "773e00d6-5091-802e-8008-c71e81d494f4",
+      "name": "登录 DataZone",
+      "w": 1440,
+      "h": 900,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "登录与空间创建",
+      "pageId": "773e00d6-5091-802e-8008-c71e81b5f8ab",
+      "id": "773e00d6-5091-802e-8008-c71e8326ece3",
+      "name": "创建账号",
+      "w": 1440,
+      "h": 900,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "登录与空间创建",
+      "pageId": "773e00d6-5091-802e-8008-c71e81b5f8ab",
+      "id": "773e00d6-5091-802e-8008-c71e8466ce49",
+      "name": "找回密码",
+      "w": 1440,
+      "h": 900,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "登录与空间创建",
+      "pageId": "773e00d6-5091-802e-8008-c71e81b5f8ab",
+      "id": "773e00d6-5091-802e-8008-c71e858e37ba",
+      "name": "选择你的第一个空间",
+      "w": 1440,
+      "h": 900,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "登录与空间创建",
+      "pageId": "773e00d6-5091-802e-8008-c71e81b5f8ab",
+      "id": "773e00d6-5091-802e-8008-c71ed5f0737a",
+      "name": "创建企业空间",
+      "w": 640,
+      "h": 570,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "登录与空间创建",
+      "pageId": "773e00d6-5091-802e-8008-c71e81b5f8ab",
+      "id": "773e00d6-5091-802e-8008-c71ed68f5835",
+      "name": "加入企业空间",
+      "w": 640,
+      "h": 460,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "登录与空间创建",
+      "pageId": "773e00d6-5091-802e-8008-c71e81b5f8ab",
+      "id": "773e00d6-5091-802e-8008-c71ed7072108",
+      "name": "重置邮件已发送",
+      "w": 640,
+      "h": 370,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    },
+    {
+      "page": "登录与空间创建",
+      "pageId": "773e00d6-5091-802e-8008-c71e81b5f8ab",
+      "id": "773e00d6-5091-802e-8008-c7207aeb1406",
+      "name": "邀请已失效",
+      "w": 640,
+      "h": 380,
+      "avatar": false,
+      "upload": 0,
+      "problems": []
+    }
+  ],
+  "changes": [
+    {
+      "page": "设计规范与组件",
+      "board": "公共组件 / 按钮、输入、状态与资料卡片",
+      "fillCount": 3,
+      "radiusCount": 13,
+      "gearCount": 0
+    },
+    {
+      "page": "工作台与问答",
+      "board": "问答引用 / 来源侧栏与原文定位",
+      "fillCount": 7,
+      "radiusCount": 8,
+      "gearCount": 0
+    },
+    {
+      "page": "工作台与问答",
+      "board": "问答来源 / 联网补充",
+      "fillCount": 1,
+      "radiusCount": 6,
+      "gearCount": 0
+    },
+    {
+      "page": "知识库与资料",
+      "board": "知识库 / 列表总览",
+      "fillCount": 0,
+      "radiusCount": 6,
+      "gearCount": 0
+    },
+    {
+      "page": "知识库与资料",
+      "board": "资料管理 / 文件夹与资料列表",
+      "fillCount": 0,
+      "radiusCount": 15,
+      "gearCount": 0
+    },
+    {
+      "page": "知识库与资料",
+      "board": "资料预览 / PDF / 员工受限操作",
+      "fillCount": 6,
+      "radiusCount": 10,
+      "gearCount": 0
+    },
+    {
+      "page": "知识库与资料",
+      "board": "资料预览 / 音频与逐字稿",
+      "fillCount": 3,
+      "radiusCount": 13,
+      "gearCount": 0
+    },
+    {
+      "page": "知识库与资料",
+      "board": "资料预览 / 视频与时间定位",
+      "fillCount": 4,
+      "radiusCount": 14,
+      "gearCount": 0
+    },
+    {
+      "page": "知识库与资料",
+      "board": "资料预览 / Excel 工作表",
+      "fillCount": 3,
+      "radiusCount": 13,
+      "gearCount": 0
+    },
+    {
+      "page": "知识库与资料",
+      "board": "资料预览 / Word 正文",
+      "fillCount": 6,
+      "radiusCount": 12,
+      "gearCount": 0
+    },
+    {
+      "page": "知识库与资料",
+      "board": "资料预览 / PPT 幻灯片",
+      "fillCount": 6,
+      "radiusCount": 12,
+      "gearCount": 0
+    },
+    {
+      "page": "知识库与资料",
+      "board": "资料回收站 / 恢复入口",
+      "fillCount": 0,
+      "radiusCount": 10,
+      "gearCount": 0
+    },
+    {
+      "page": "知识库与资料",
+      "board": "资料预览 / 网页与来源",
+      "fillCount": 3,
+      "radiusCount": 12,
+      "gearCount": 0
+    },
+    {
+      "page": "知识库与资料",
+      "board": "资料搜索 / 无结果",
+      "fillCount": 0,
+      "radiusCount": 7,
+      "gearCount": 0
+    },
+    {
+      "page": "企业审核与使用申请",
+      "board": "资料审核",
+      "fillCount": 0,
+      "radiusCount": 10,
+      "gearCount": 0
+    },
+    {
+      "page": "企业审核与使用申请",
+      "board": "资料使用申请",
+      "fillCount": 0,
+      "radiusCount": 10,
+      "gearCount": 0
+    },
+    {
+      "page": "企业审核与使用申请",
+      "board": "我的资料提交",
+      "fillCount": 0,
+      "radiusCount": 10,
+      "gearCount": 0
+    },
+    {
+      "page": "企业审核与使用申请",
+      "board": "我的使用申请",
+      "fillCount": 0,
+      "radiusCount": 10,
+      "gearCount": 0
+    },
+    {
+      "page": "企业审核与使用申请",
+      "board": "审核资料 · 客户调研访谈",
+      "fillCount": 1,
+      "radiusCount": 9,
+      "gearCount": 0
+    },
+    {
+      "page": "企业审核与使用申请",
+      "board": "审批使用申请",
+      "fillCount": 1,
+      "radiusCount": 8,
+      "gearCount": 0
+    },
+    {
+      "page": "企业审核与使用申请",
+      "board": "资料已退回 · 请修改后提交",
+      "fillCount": 0,
+      "radiusCount": 7,
+      "gearCount": 0
+    },
+    {
+      "page": "知识图谱与纠错",
+      "board": "知识图谱",
+      "fillCount": 1,
+      "radiusCount": 11,
+      "gearCount": 0
+    },
+    {
+      "page": "知识图谱与纠错",
+      "board": "纠正知识关联",
+      "fillCount": 0,
+      "radiusCount": 9,
+      "gearCount": 0
+    },
+    {
+      "page": "知识图谱与纠错",
+      "board": "图谱纠错记录",
+      "fillCount": 0,
+      "radiusCount": 10,
+      "gearCount": 0
+    },
+    {
+      "page": "企业成员与权限",
+      "board": "企业成员",
+      "fillCount": 0,
+      "radiusCount": 11,
+      "gearCount": 0
+    },
+    {
+      "page": "企业成员与权限",
+      "board": "资料查阅与使用权限",
+      "fillCount": 0,
+      "radiusCount": 7,
+      "gearCount": 0
+    },
+    {
+      "page": "企业成员与权限",
+      "board": "成员详情 · 陈然",
+      "fillCount": 0,
+      "radiusCount": 9,
+      "gearCount": 0
+    },
+    {
+      "page": "企业成员与权限",
+      "board": "设置 / 企业空间",
+      "fillCount": 0,
+      "radiusCount": 0,
+      "gearCount": 1
+    },
+    {
+      "page": "上传与资料处理",
+      "board": "上传资料",
+      "fillCount": 0,
+      "radiusCount": 3,
+      "gearCount": 0
+    },
+    {
+      "page": "上传与资料处理",
+      "board": "粘贴文字",
+      "fillCount": 0,
+      "radiusCount": 4,
+      "gearCount": 0
+    },
+    {
+      "page": "上传与资料处理",
+      "board": "导入网页",
+      "fillCount": 0,
+      "radiusCount": 4,
+      "gearCount": 0
+    },
+    {
+      "page": "上传与资料处理",
+      "board": "上传与分析任务",
+      "fillCount": 0,
+      "radiusCount": 6,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "申请下载原文件",
+      "fillCount": 0,
+      "radiusCount": 4,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "申请复制资料内容",
+      "fillCount": 0,
+      "radiusCount": 4,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "申请导出回答",
+      "fillCount": 0,
+      "radiusCount": 4,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "申请已提交",
+      "fillCount": 0,
+      "radiusCount": 2,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "申请已同意",
+      "fillCount": 0,
+      "radiusCount": 3,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "申请未通过",
+      "fillCount": 0,
+      "radiusCount": 3,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "退回资料",
+      "fillCount": 0,
+      "radiusCount": 2,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "确认通过审核",
+      "fillCount": 0,
+      "radiusCount": 2,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "同意使用申请",
+      "fillCount": 0,
+      "radiusCount": 2,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "拒绝使用申请",
+      "fillCount": 0,
+      "radiusCount": 2,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "分享企业对话",
+      "fillCount": 2,
+      "radiusCount": 5,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "已分享给企业成员",
+      "fillCount": 0,
+      "radiusCount": 2,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "选择提问范围",
+      "fillCount": 1,
+      "radiusCount": 8,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "切换空间",
+      "fillCount": 1,
+      "radiusCount": 2,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "新建知识库",
+      "fillCount": 0,
+      "radiusCount": 3,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "新建文件夹",
+      "fillCount": 0,
+      "radiusCount": 3,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "邀请企业成员",
+      "fillCount": 0,
+      "radiusCount": 5,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "设为企业管理员",
+      "fillCount": 0,
+      "radiusCount": 2,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "移除企业成员",
+      "fillCount": 0,
+      "radiusCount": 2,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "确认权限变更",
+      "fillCount": 0,
+      "radiusCount": 2,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "资料权限已变更",
+      "fillCount": 0,
+      "radiusCount": 2,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "资料无法处理",
+      "fillCount": 0,
+      "radiusCount": 4,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "发现重复资料",
+      "fillCount": 0,
+      "radiusCount": 4,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "网页导入失败",
+      "fillCount": 0,
+      "radiusCount": 2,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "提交图谱纠错建议",
+      "fillCount": 0,
+      "radiusCount": 3,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "纠错已保存",
+      "fillCount": 0,
+      "radiusCount": 2,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "编辑知识关系",
+      "fillCount": 0,
+      "radiusCount": 5,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "移动资料",
+      "fillCount": 0,
+      "radiusCount": 3,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "删除资料",
+      "fillCount": 0,
+      "radiusCount": 2,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "恢复资料",
+      "fillCount": 0,
+      "radiusCount": 2,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "申请查阅资料",
+      "fillCount": 0,
+      "radiusCount": 3,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "退出登录",
+      "fillCount": 0,
+      "radiusCount": 2,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "转让企业所有者",
+      "fillCount": 0,
+      "radiusCount": 3,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "解散企业确认",
+      "fillCount": 0,
+      "radiusCount": 3,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "重命名资料",
+      "fillCount": 0,
+      "radiusCount": 3,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "导出回答",
+      "fillCount": 0,
+      "radiusCount": 3,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "下载资料",
+      "fillCount": 0,
+      "radiusCount": 3,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "联网补充设置",
+      "fillCount": 0,
+      "radiusCount": 4,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "企业暂未允许联网补充",
+      "fillCount": 0,
+      "radiusCount": 2,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "选择回答方式",
+      "fillCount": 0,
+      "radiusCount": 4,
+      "gearCount": 0
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "空间管理",
+      "fillCount": 0,
+      "radiusCount": 0,
+      "gearCount": 1
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "账号菜单 / Plus会员",
+      "fillCount": 0,
+      "radiusCount": 0,
+      "gearCount": 1
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "账号菜单 / Free会员",
+      "fillCount": 0,
+      "radiusCount": 0,
+      "gearCount": 1
+    },
+    {
+      "page": "操作弹窗与审批结果",
+      "board": "账号菜单 / Pro会员",
+      "fillCount": 0,
+      "radiusCount": 0,
+      "gearCount": 1
+    },
+    {
+      "page": "设置与通知",
+      "board": "设置 / 常规",
+      "fillCount": 0,
+      "radiusCount": 0,
+      "gearCount": 1
+    },
+    {
+      "page": "设置与通知",
+      "board": "通知中心",
+      "fillCount": 0,
+      "radiusCount": 10,
+      "gearCount": 0
+    },
+    {
+      "page": "设置与通知",
+      "board": "设置 / 会员与用量",
+      "fillCount": 0,
+      "radiusCount": 0,
+      "gearCount": 1
+    },
+    {
+      "page": "设置与通知",
+      "board": "企业操作记录",
+      "fillCount": 0,
+      "radiusCount": 10,
+      "gearCount": 0
+    },
+    {
+      "page": "设置与通知",
+      "board": "设置 / 个人资料",
+      "fillCount": 0,
+      "radiusCount": 0,
+      "gearCount": 1
+    },
+    {
+      "page": "设置与通知",
+      "board": "设置 / 外观 / 深色",
+      "fillCount": 0,
+      "radiusCount": 0,
+      "gearCount": 1
+    },
+    {
+      "page": "设置与通知",
+      "board": "设置 / 通知偏好",
+      "fillCount": 0,
+      "radiusCount": 0,
+      "gearCount": 1
+    },
+    {
+      "page": "设置与通知",
+      "board": "设置 / 帮助与关于",
+      "fillCount": 0,
+      "radiusCount": 0,
+      "gearCount": 1
+    },
+    {
+      "page": "设置与通知",
+      "board": "设置 / 外观 / 浅色",
+      "fillCount": 0,
+      "radiusCount": 0,
+      "gearCount": 1
+    },
+    {
+      "page": "登录与空间创建",
+      "board": "登录 DataZone",
+      "fillCount": 0,
+      "radiusCount": 3,
+      "gearCount": 0
+    },
+    {
+      "page": "登录与空间创建",
+      "board": "创建账号",
+      "fillCount": 0,
+      "radiusCount": 4,
+      "gearCount": 0
+    },
+    {
+      "page": "登录与空间创建",
+      "board": "找回密码",
+      "fillCount": 0,
+      "radiusCount": 2,
+      "gearCount": 0
+    },
+    {
+      "page": "登录与空间创建",
+      "board": "创建企业空间",
+      "fillCount": 0,
+      "radiusCount": 3,
+      "gearCount": 0
+    },
+    {
+      "page": "登录与空间创建",
+      "board": "加入企业空间",
+      "fillCount": 0,
+      "radiusCount": 2,
+      "gearCount": 0
+    },
+    {
+      "page": "登录与空间创建",
+      "board": "重置邮件已发送",
+      "fillCount": 0,
+      "radiusCount": 2,
+      "gearCount": 0
+    },
+    {
+      "page": "登录与空间创建",
+      "board": "邀请已失效",
+      "fillCount": 0,
+      "radiusCount": 2,
+      "gearCount": 0
+    },
+    {
+      "page": "工作台与问答",
+      "board": "问答来源 / 联网补充",
+      "reason": "统一会话布局，补齐用户与AI头像、区分资料来源"
+    },
+    {
+      "page": "设置与通知",
+      "board": "通知中心",
+      "reason": "用设置分类替换会话记录，去除无关上传按钮"
+    },
+    {
+      "page": "设置与通知",
+      "board": "企业操作记录",
+      "reason": "用设置分类替换会话记录，去除无关上传按钮"
+    }
+  ],
+  "components": 9
+}
