@@ -406,7 +406,7 @@ export default function ModelSettings({
           <div className="model-security-note">
             <ShieldCheck size={18} />
             <p>
-              密钥保存在系统钥匙串。启用云端模型后，提问和有权访问的相关资料会发送到你选择的服务。连接测试只发送固定短文本，不发送知识库资料。
+              密钥保存在服务端安全凭据存储中。启用云端模型后，提问和有权访问的相关资料会发送到你选择的服务。连接测试只发送固定短文本，不发送知识库资料。
             </p>
           </div>
           <details className="model-protocol-note">

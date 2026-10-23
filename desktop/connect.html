@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; object-src 'none'; base-uri 'none'"
+    />
+    <title>连接 DataZone</title>
+    <link rel="stylesheet" href="connect.css" />
+  </head>
+  <body>
+    <main>
+      <img src="icon.png" width="72" height="72" alt="DataZone" />
+      <h1>连接你的知识空间</h1>
+      <p>输入管理员提供的服务器地址。</p>
+      <form id="connection">
+        <label for="server">服务器地址</label
+        ><input
+          id="server"
+          type="url"
+          required
+          placeholder="https://knowledge.example.com"
+          autocomplete="url"
+        /><button id="submit">连接服务器</button>
+      </form>
+      <p id="status" role="status"></p>
+      <small>账号和资料保存在服务器。远程连接使用 HTTPS。</small>
+    </main>
+    <script src="connect.js"></script>
+  </body>
+</html>

@@ -12,3 +12,7 @@ __pycache__/
 # 本机生成的项目路径和工具缓存
 desktop/runtime.json
 .ruff_cache/
+
+infra/server/.env
+*.backup.tar
+*.backup.tar.gz

@@ -38,6 +38,10 @@ def main():
         return
     report = {"created": [], "existing": [], "ready": [], "statistics": {}}
     with httpx.Client(base_url="http://127.0.0.1:18765/api", timeout=30) as c:
+        state = c.get("/auth/status")
+        state.raise_for_status()
+        if not state.json().get("demo"):
+            raise RuntimeError("此脚本仅用于显式隔离的演示环境；真实账号请使用界面导入示例文件")
         login = c.post("/auth/demo", json={"user_id": 1})
         login.raise_for_status()
         c.headers["Authorization"] = "Bearer " + login.json()["token"]

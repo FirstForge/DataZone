@@ -1,0 +1,29 @@
+name: datazone-tests
+services:
+  mysql:
+    image: mysql:9.7.0
+    environment:
+      MYSQL_ROOT_PASSWORD: local-isolated-test-only
+      MYSQL_DATABASE: datazone_demo_test
+      MYSQL_USER: datazone
+      MYSQL_PASSWORD: local-isolated-test-only
+    ports: ["127.0.0.1:13307:3306"]
+    tmpfs: ["/var/lib/mysql"]
+    healthcheck:
+      test: [CMD-SHELL, 'mysqladmin ping -h localhost -uroot -p$$MYSQL_ROOT_PASSWORD --silent']
+      interval: 3s
+      timeout: 5s
+      retries: 60
+  neo4j:
+    image: neo4j:5.26.12-community
+    environment:
+      NEO4J_AUTH: neo4j/local-isolated-test-only
+      NEO4J_server_memory_heap_initial__size: 256m
+      NEO4J_server_memory_heap_max__size: 512m
+    ports: ["127.0.0.1:17688:7687"]
+    tmpfs: ["/data"]
+    healthcheck:
+      test: [CMD-SHELL, 'wget -q -O /dev/null http://localhost:7474 || exit 1']
+      interval: 5s
+      timeout: 5s
+      retries: 60

@@ -109,3 +109,19 @@ def make_test_chat(client, space, library):
             )
         )
     return id
+
+
+@pytest.fixture(scope="module", autouse=True)
+def prevent_real_data_changes(request):
+    """Refuse integration tests against normal user databases, even when called directly."""
+    if request.module.__name__.split(".")[-1] in (
+        "test_llm",
+        "test_encrypted_store",
+        "test_backup_validation",
+    ):
+        return
+    from backend.config import settings
+
+    assert settings.database_url and settings.database_url.split("?")[0].endswith(
+        "_test"
+    ), "请使用 scripts/test_backend.py；禁止对正常用户数据库运行集成测试"

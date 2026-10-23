@@ -2550,3 +2550,24 @@ p {
   opacity: 0.45;
   cursor: default;
 }
+
+/* Account onboarding uses the same neutral palette as the workspace. */
+.account-screen { height: 100dvh; overflow-y: auto; display: flex; flex-direction: column; align-items: center; padding: 32px 24px; background: var(--bg); color: var(--text); }
+.account-panel { width: min(100%, 440px); flex-shrink: 0; margin: auto 0; padding: 36px; border: 1px solid var(--border, #383838); border-radius: 24px; background: var(--card); box-shadow: var(--shadow); }
+.account-panel h1 { font-size: 26px; margin: 14px 0; }
+.account-panel p { line-height: 1.65; }
+.account-eyebrow, .muted { opacity: .65; }
+.account-panel form, .account-settings form { display: grid; gap: 16px; margin: 24px 0; }
+.account-panel label, .account-settings label { display: grid; gap: 8px; font-size: 14px; }
+.account-panel input, .account-settings input { width: 100%; min-width: 0; padding: 12px 14px; border: 1px solid var(--border, #444); border-radius: 10px; background: transparent; color: inherit; }
+.account-panel small { opacity: .7; line-height: 1.6; }
+.account-panel button { min-height: 42px; }
+.account-error { color: #e99f91; overflow-wrap: anywhere; }
+.account-settings { max-width: 880px; }
+.account-settings form { max-width: 440px; }
+.account-settings h2, .account-settings h3 { margin: 26px 0 14px; }
+.account-settings .permission-row { gap: 16px; flex-wrap: wrap; padding: 16px 0; }
+.account-settings .actions, .demo-accounts { display: flex; flex-wrap: wrap; gap: 8px; }
+.account-settings .actions button { font-size: 12px; padding: 8px; }
+.account-settings input:focus-visible, .account-panel input:focus-visible { outline: 2px solid #a1b5ce; outline-offset: 2px; }
+:root[data-theme="light"] .account-error { color: #9a3429; }

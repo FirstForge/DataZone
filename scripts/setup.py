@@ -1,7 +1,7 @@
 """Bootstrap the local development environment without modifying global runtimes."""
 
 from pathlib import Path
-import secrets, subprocess, sys, json
+import secrets, subprocess, sys
 
 root = Path(__file__).resolve().parent.parent
 if not (root / ".env").exists():
@@ -13,7 +13,6 @@ if not (root / ".env").exists():
                 "MYSQL_ROOT_PASSWORD",
                 "MYSQL_PASSWORD",
                 "NEO4J_PASSWORD",
-                "SESSION_SECRET",
             ]
         )
         + "\n"
@@ -26,5 +25,4 @@ subprocess.run(
     check=True,
 )
 subprocess.run(["npm", "ci"], cwd=root, check=True)
-(root / "desktop/runtime.json").write_text(json.dumps({"projectRoot": str(root)}))
 print("准备完成。启动 Docker Desktop 后运行 ./scripts/start.sh")

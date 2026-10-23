@@ -9,9 +9,12 @@
     "dev:web": "vite --config frontend/vite.config.ts",
     "build": "tsc --noEmit && vite build --config frontend/vite.config.ts",
     "desktop": "electron .",
-    "package:mac": "npm run build && electron-builder --mac dir"
+    "package:mac": "npm run build && electron-builder --mac dir",
+    "test": "node --experimental-strip-types --test frontend/tests/*.test.ts",
+    "test:e2e": "playwright test"
   },
   "devDependencies": {
+    "@playwright/test": "1.64.1",
     "@radix-ui/react-context-menu": "^2.4.1",
     "@radix-ui/react-dialog": "^1.1.15",
     "@radix-ui/react-dropdown-menu": "^2.1.16",
@@ -41,7 +44,7 @@
     },
     "files": [
       "desktop/**",
-      "frontend/dist/**",
+      "!desktop/runtime.json",
       "package.json"
     ],
     "mac": {

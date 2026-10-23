@@ -1,0 +1,15 @@
+name: 问题报告
+description: 提供可复现的问题与环境信息
+title: '[问题] '
+body:
+  - type: textarea
+    id: environment
+    attributes: {label: 运行环境, description: 操作系统、版本、浏览器或桌面端、自部署方式}
+    validations: {required: true}
+  - type: textarea
+    id: reproduce
+    attributes: {label: 复现步骤, description: 最少步骤、期望结果、实际结果；不要附带密码或私人资料}
+    validations: {required: true}
+  - type: textarea
+    id: diagnostics
+    attributes: {label: 已去除敏感信息的日志或截图}

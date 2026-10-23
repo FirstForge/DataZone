@@ -55,6 +55,8 @@ export type Bootstrap = {
     id: number;
     name: string;
     plan: string;
+    username?: string;
+    instance_admin?: boolean;
     settings: {
       theme?: string;
       notifications?: boolean;
@@ -65,19 +67,30 @@ export type Bootstrap = {
   };
   spaces: Space[];
   model_configured: boolean;
+  demo?: boolean;
 };
-export const API =
-  location.protocol === "file:" ? "http://127.0.0.1:18765/api" : "/api";
+export const API = "/api";
+let requestGeneration = 0;
+export function invalidateRequests() {
+  requestGeneration += 1;
+}
+export class ApiError extends Error {
+  status: number;
+  constructor(message: string, status: number) {
+    super(message);
+    this.status = status;
+  }
+}
 export async function api<T>(
   path: string,
   body?: unknown,
   method = "GET",
 ): Promise<T> {
-  const token = localStorage.getItem("datazone-session");
+  const generation = requestGeneration;
   const res = await fetch(API + path, {
     method,
+    credentials: "same-origin",
     headers: {
-      ...(token ? { Authorization: "Bearer " + token } : {}),
       ...(body instanceof FormData
         ? {}
         : { "Content-Type": "application/json" }),
@@ -89,19 +102,31 @@ export async function api<T>(
           ? body
           : JSON.stringify(body),
   });
+  if (generation !== requestGeneration)
+    throw new ApiError("登录状态已改变，请重试", 401);
   if (!res.ok) {
+    if (
+      res.status === 401 &&
+      !path.startsWith("/auth/") &&
+      path !== "/bootstrap"
+    ) {
+      invalidateRequests();
+      window.dispatchEvent(new Event("datazone-session-expired"));
+    }
     let msg = "请求失败";
     try {
       const err = await res.json();
       msg = typeof err.detail === "string" ? err.detail : "请检查输入内容";
     } catch {}
-    throw new Error(msg);
+    throw new ApiError(msg, res.status);
   }
-  return res.json();
+  const result = await res.json();
+  if (generation !== requestGeneration)
+    throw new ApiError("登录状态已改变，请重试", 401);
+  return result;
 }
-export async function login(id: number) {
-  const r = await api<{ token: string }>("/auth/demo", { user_id: id }, "POST");
-  localStorage.setItem("datazone-session", r.token);
+export async function demoLogin(id: number) {
+  await api("/auth/demo", { user_id: id }, "POST");
 }
 export const statusName: Record<string, string> = {
   pending: "待审核",

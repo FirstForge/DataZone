@@ -74,9 +74,9 @@ def model_summary(s, space_id):
 
 
 def manage(s, u, space_id):
-    from backend.app import member
+    from backend.permissions import member
 
-    if member(s, u, space_id).role != "admin":
+    if member(s, u, space_id).role not in ("admin", "owner"):
         raise HTTPException(403, "只有空间管理员可以管理模型接口")
 
 
@@ -139,7 +139,9 @@ class SelectModel(BaseModel):
 
 
 def install_model_routes(app):
-    from backend.app import Space, db, current, member, event, uid
+    from backend.models import Space
+    from backend.permissions import db, member, event, uid
+    from backend.auth import current
 
     @app.get("/api/model-presets")
     def presets(u=Depends(current)):
@@ -149,7 +151,7 @@ def install_model_routes(app):
     def settings(space_id: int, u=Depends(current), s: Session = Depends(db)):
         m = member(s, u, space_id)
         return {
-            "can_manage": m.role == "admin",
+            "can_manage": m.role in ("admin", "owner"),
             "active": model_summary(s, space_id),
             "profiles": [
                 safe_profile(p)
@@ -157,9 +159,9 @@ def install_model_routes(app):
                     select(ModelProfile).where(ModelProfile.space_id == space_id)
                 )
             ]
-            if m.role == "admin"
+            if m.role in ("admin", "owner")
             else [],
-            "legacy_available": bool(os.getenv("LLM_API_KEY")) and m.role == "admin",
+            "legacy_available": bool(os.getenv("LLM_API_KEY")) and m.role in ("admin", "owner"),
         }
 
     @app.post("/api/spaces/{space_id}/model-profiles")
@@ -334,9 +336,9 @@ def install_model_routes(app):
 
 
 def available_choices(s, u, space_id):
-    from backend.app import member
+    from backend.permissions import member
 
-    admin = member(s, u, space_id).role == "admin"
+    admin = member(s, u, space_id).role in ("admin", "owner")
     active = active_connection(s, space_id)
     profiles = (
         list(s.scalars(select(ModelProfile).where(ModelProfile.space_id == space_id)))
@@ -356,13 +358,13 @@ def available_choices(s, u, space_id):
 
 
 def resolve_question_model(s, u, space_id, profile_id=None, model=None):
-    from backend.app import member
+    from backend.permissions import member
 
     active = active_connection(s, space_id)
     p = profile_in_space(s, space_id, profile_id) if profile_id else active
     if not p:
         raise HTTPException(409, "尚未配置问答模型，请先配置并启用模型")
-    if member(s, u, space_id).role != "admin" and (not active or p.id != active.id):
+    if member(s, u, space_id).role not in ("admin", "owner") and (not active or p.id != active.id):
         raise HTTPException(403, "只能使用管理员启用的模型连接")
     selected = model or p.config["model"]
     if selected not in [p.config["model"], *(p.models or [])]:

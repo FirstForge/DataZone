@@ -52,9 +52,9 @@ class SearchDraft(BaseModel):
 
 
 def status(s, u, space_id):
-    from backend.app import member
+    from backend.permissions import member
 
-    admin = member(s, u, space_id).role == "admin"
+    admin = member(s, u, space_id).role in ("admin", "owner")
     p = s.get(SearchProfile, space_id)
     config = SearchConfig(**p.config) if p else SearchConfig()
     configured = bool(p and (config.provider == "searxng" or p.secret_ref))
@@ -192,7 +192,9 @@ def run_search(s, u, space_id, query):
 
 
 def install_search_routes(app):
-    from backend.app import db, current, member, uid, Space
+    from backend.models import Space
+    from backend.permissions import db, member, uid
+    from backend.auth import current
 
     @app.get("/api/spaces/{space_id}/search-settings")
     def settings(space_id: int, u=Depends(current), s=Depends(db)):
@@ -200,7 +202,7 @@ def install_search_routes(app):
 
     @app.put("/api/spaces/{space_id}/search-settings")
     def save(space_id: int, draft: SearchDraft, u=Depends(current), s=Depends(db)):
-        if member(s, u, space_id).role != "admin":
+        if member(s, u, space_id).role not in ("admin", "owner"):
             raise HTTPException(403, "仅管理员可配置搜索服务")
         s.scalar(select(Space).where(Space.id == space_id).with_for_update())
         p = s.get(SearchProfile, space_id)

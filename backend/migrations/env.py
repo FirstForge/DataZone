@@ -1,5 +1,6 @@
 from alembic import context
-from backend.app import engine, Base
+from backend.db import engine, Base
+from backend import models, auth_models, model_config, search
 
 with engine.connect() as connection:
     context.configure(connection=connection, target_metadata=Base.metadata)
