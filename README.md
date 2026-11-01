@@ -1,6 +1,18 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="frontend/public/logo-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="frontend/public/logo-light.svg">
+  <img src="frontend/public/logo-light.svg" alt="DataZone Logo" width="128" height="128">
+</picture>
+
 # DataZone
 
+**简体中文** · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md)
+
 **让知识，彼此连接。**
+
+</div>
 
 DataZone 是面向个人与团队的智能知识库：整理资料、围绕有权访问的内容提问、核对回答出处，并探索资料之间的知识关系。
 
@@ -68,6 +80,8 @@ npm run build
 ```
 
 界面完整验证与开发流程见[开发与测试说明](docs/项目说明/开发与测试说明.md)。后端测试必须使用隔离脚本，不对正常使用的数据库直接运行。模型测试使用本地模拟服务，不代表已经实测全部真实付费供应商。
+
+本 README 提供四种语言；以下详细文档与贡献指南目前以简体中文维护。
 
 欢迎先阅读[贡献指南](CONTRIBUTING.md)。完整文档入口为[文档总览](docs/文档总览.md)。
 
